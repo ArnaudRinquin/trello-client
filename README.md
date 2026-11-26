@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Deprecated.** This project is no longer maintained and is kept for reference only. Issues and pull requests are not monitored.
+
 # TRELLO-CLIENT
 
 An (almost) empty Trello client app written using:
@@ -28,4 +31,3 @@ You can activate livereload!
 ```
 npm run dev
 ```
-
